@@ -8,7 +8,7 @@
 |---|---|---|
 | Проект 1. ИИ вокруг нас | https://eagle1man.github.io/stanford-ai-literacy-course/individual/01-ai.html | [qr-01.png](individual/qr-01.png) |
 | Проект 2. Выбор стратегии (теория игр) | https://eagle1man.github.io/stanford-ai-literacy-course/individual/02-games.html | [qr-02.png](individual/qr-02.png) |
-| Проект 3. RAG и агенты | https://eagle1man.github.io/stanford-ai-literacy-course/individual/03-rag.html · [PPTX](individual/03-rag-presentation.pptx) · [PDF](individual/03-rag-presentation.pdf) | [qr-03.png](individual/qr-03.png) |
+| Проект 3. RAG и агенты | https://eagle1man.github.io/stanford-ai-literacy-course/individual/03-rag.html · [PPTX](individual/03-rag-presentation.pptx) · [PDF](individual/03-rag-presentation.pdf) · [Transformer Explainer](https://poloclub.github.io/transformer-explainer/) | [qr-03.png](individual/qr-03.png) |
 
 Самопроверка страниц с `#selftest`: 80 из 80 на каждой. QR-коды проверены декодированием — ведут на нужные адреса.
 
